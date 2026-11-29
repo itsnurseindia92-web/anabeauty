@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itsnurseindia92-web.github.io/anabeauty/sitemap.xml
